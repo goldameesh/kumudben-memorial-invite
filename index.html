@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="શ્રી મનાનીય કુમુદબેન હિરાલાલ શાહ - આનંદ ઉત્સવ પ્રોગ્રામ">
+    <meta property="og:description" content="તા: 27/28 ડિસેમ્બર 2025 | વિનય વાટીકા, વઢવાણ">
+    <meta property="og:type" content="website">
+    <title>શ્રી કુમુદબેન શાહ - આનંદ ઉત્સવ પ્રોગ્રામ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #9b7ec7;
+            --primary-light: #b8a5d6;
+            --primary-lighter: #d4c5e8;
+            --primary-lightest: #e8dff5;
+            --bg-gradient: linear-gradient(135deg, #f5f0ff 0%, #e8dff5 100%);
+            --card-shadow: 0 8px 32px rgba(155, 126, 199, 0.15);
+            --hover-shadow: 0 12px 48px rgba(155, 126, 199, 0.25);
+        }
+        
+        body {
+            font-family: 'Noto Sans Gujarati', 'Poppins', sans-serif;
+            background: var(--bg-gradient);
+            min-height: 100vh;
+            padding: 0;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        
+        .floating-flowers {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        
+        .flower {
+            position: absolute;
+            font-size: 30px;
+            opacity: 0.15;
+            animation: float 20s infinite ease-in-out;
+        }
+        
+        .flower:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .flower:nth-child(2) { left: 30%; animation-delay: 3s; }
+        .flower:nth-child(3) { left: 50%; animation-delay: 6s; }
+        .flower:nth-child(4) { left: 70%; animation-delay: 9s; }
+        .flower:nth-child(5) { left: 90%; animation-delay: 12s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(-100px) rotate(0deg); }
+            50% { transform: translateY(100vh) rotate(360deg); }
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #9b7ec7 0%, #b8a5d6 50%, #c5b3dd 100%);
+            color: white;
+            padding: 50px 20px 40px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 10px 40px rgba(155, 126, 199, 0.3);
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 50% 100%, 0 85%);
+            padding-bottom: 80px;
+        }
+        
+        .header::before {
+            content: '🌸';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 40px;
+            opacity: 0.3;
+            animation: pulse 3s infinite;
+        }
+        
+        .header::after {
+            content: '🌸';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 40px;
+            opacity: 0.3;
+            animation: pulse 3s infinite 1.5s;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.3; }
+            50% { transform: scale(1.2); opacity: 0.6; }
+        }
+        
+        .lang-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: white;
+            color: var(--primary);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 10;
+        }
+        
+        .lang-toggle:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 25px rgba(0,0,0,0.3);
+            background: linear-gradient(135deg, #fff, #f8f5ff);
+        }
+        
+        .lang-toggle:active {
+            transform: translateY(-1px);
+        }
+        
+        .title {
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: 400;
+            opacity: 0.95;
+            letter-spacing: 1px;
+        }
+        
+        .main-title {
+            font-size: 36px;
+            margin: 20px 0;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+            line-height: 1.4;
+        }
+        
+        .subtitle {
+            font-size: 32px;
+            margin: 15px 0;
+            font-weight: 600;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.15);
+        }
+        
+        .date-badge {
+            display: inline-block;
+            background: white;
+            color: var(--primary);
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 20px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .photo-section {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+            margin: -40px 20px 0;
+            border-radius: 30px 30px 0 0;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .photo-frame {
+            display: inline-block;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(155, 126, 199, 0.3);
+            position: relative;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .photo-frame::before,
+        .photo-frame::after {
+            content: '✨';
+            position: absolute;
+            font-size: 24px;
+        }
+        
+        .photo-frame::before {
+            top: -10px;
+            left: -10px;
+            animation: sparkle 2s infinite;
+        }
+        
+        .photo-frame::after {
+            bottom: -10px;
+            right: -10px;
+            animation: sparkle 2s infinite 1s;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+        
+        .photo-placeholder {
+            width: 220px;
+            height: 280px;
+            background: linear-gradient(135deg, var(--primary-lightest), var(--primary-lighter));
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: var(--primary);
+        }
+        
+        .content {
+            padding: 40px 20px;
+            background: white;
+            margin: 0 20px;
+        }
+        
+        .day-section {
+            margin-bottom: 50px;
+            padding: 35px;
+            background: linear-gradient(to right, #fdfcff, #f8f5ff);
+            border-radius: 25px;
+            border-left: 6px solid var(--primary);
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s ease;
+            animation: slideIn 0.6s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .day-section:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--hover-shadow);
+        }
+        
+        .day-header {
+            font-size: 28px;
+            color: var(--primary);
+            margin-bottom: 25px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .day-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(155, 126, 199, 0.3);
+        }
+        
+        .schedule-item {
+            padding: 18px 20px;
+            margin: 12px 0;
+            background: white;
+            border-radius: 15px;
+            border-left: 4px solid var(--primary-lighter);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .schedule-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 6px 20px rgba(155, 126, 199, 0.2);
+            border-left-color: var(--primary);
+        }
+        
+        .time {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 18px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .time::before {
+            content: '🕐';
+            font-size: 20px;
+        }
+        
+        .activity {
+            color: #333;
+            font-size: 17px;
+            line-height: 1.7;
+            padding-left: 28px;
+        }
+        
+        .menu-section {
+            background: linear-gradient(135deg, #fdfcff, var(--primary-lightest));
+            padding: 40px 30px;
+            border-radius: 25px;
+            margin-top: 40px;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .menu-title {
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 30px;
+            font-weight: 700;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .menu-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            border-radius: 2px;
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .menu-card {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(155, 126, 199, 0.15);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary-lighter);
+        }
+        
+        .menu-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 12px 35px rgba(155, 126, 199, 0.25);
+            border-top-color: var(--primary);
+        }
+        
+        .menu-time {
+            font-size: 18px;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--primary-lightest);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .menu-time::before {
+            content: '🍽️';
+            font-size: 22px;
+        }
+        
+        .menu-items {
+            list-style: none;
+        }
+        
+        .menu-items li {
+            padding: 8px 0;
+            color: #555;
+            font-size: 15px;
+            position: relative;
+            padding-left: 25px;
+            line-height: 1.6;
+        }
+        
+        .menu-items li:before {
+            content: "🌿";
+            position: absolute;
+            left: 0;
+            font-size: 14px;
+        }
+        
+        .location-section {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 25px;
+            margin-top: 40px;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .location-title {
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 25px;
+            font-weight: 700;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .location-title::before {
+            content: '📍';
+            font-size: 36px;
+        }
+        
+        .location-details {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 19px;
+            color: #333;
+            line-height: 2;
+            padding: 20px;
+            background: var(--primary-lightest);
+            border-radius: 15px;
+        }
+        
+        .location-details strong {
+            color: var(--primary);
+            font-size: 22px;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 18px;
+            color: #666;
+            padding: 15px;
+            background: #f8f5ff;
+            border-radius: 12px;
+        }
+        
+        .contact-info a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 20px;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .contact-info a:hover {
+            color: var(--primary-light);
+            transform: scale(1.05);
+        }
+        
+        .contact-info a::before {
+            content: '📞';
+            font-size: 22px;
+        }
+        
+        .map-container {
+            margin-top: 25px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(155, 126, 199, 0.2);
+            border: 3px solid var(--primary-lightest);
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+        
+        .map-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 35px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 16px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(155, 126, 199, 0.3);
+        }
+        
+        .map-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(155, 126, 199, 0.4);
+        }
+        
+        .map-button::before {
+            content: '🗺️ ';
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 16px;
+            margin: 40px 20px 20px;
+            border-radius: 25px;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .footer p {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+        
+        .share-section {
+            text-align: center;
+            padding: 30px 20px;
+            background: white;
+            margin: 0 20px 20px;
+            border-radius: 25px;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .share-title {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .share-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .share-btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+        }
+        
+        .whatsapp-btn:hover {
+            background: #20BA5A;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.4);
+        }
+        
+        .copy-btn {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .copy-btn:hover {
+            background: var(--primary-light);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(155, 126, 199, 0.4);
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 15px 30px;
+                padding-bottom: 70px;
+            }
+            
+            .lang-toggle {
+                top: 15px;
+                right: 15px;
+                padding: 10px 18px;
+                font-size: 12px;
+            }
+            
+            .title {
+                font-size: 16px;
+            }
+            
+            .main-title {
+                font-size: 26px;
+            }
+            
+            .subtitle {
+                font-size: 24px;
+            }
+            
+            .date-badge {
+                font-size: 16px;
+                padding: 12px 25px;
+            }
+            
+            .photo-section {
+                padding: 40px 15px;
+            }
+            
+            .content {
+                padding: 30px 15px;
+            }
+            
+            .day-section {
+                padding: 25px 20px;
+            }
+            
+            .day-header {
+                font-size: 22px;
+            }
+            
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .menu-section,
+            .location-section {
+                padding: 30px 20px;
+            }
+            
+            .map-container iframe {
+                height: 350px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .main-title {
+                font-size: 22px;
+            }
+            
+            .subtitle {
+                font-size: 20px;
+            }
+            
+            .day-header {
+                font-size: 20px;
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .schedule-item {
+                padding: 15px;
+            }
+            
+            .time {
+                font-size: 16px;
+            }
+            
+            .activity {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-flowers">
+        <div class="flower">🌸</div>
+        <div class="flower">🌺</div>
+        <div class="flower">🌸</div>
+        <div class="flower">🌺</div>
+        <div class="flower">🌸</div>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <button class="lang-toggle" onclick="toggleLanguage()" aria-label="Toggle Language">
+                <span id="lang-btn-text">English</span>
+            </button>
+            
+            <div id="gu-header">
+                <div class="title">શ્રી મહાવીરાય નમઃ</div>
+                <div class="main-title">શ્રી મનાનીય કુમુદબેન હિરાલાલ શાહ</div>
+                <div class="subtitle">આનંદ ઉત્સવ પ્રોગ્રામ</div>
+                <div class="date-badge">તા: 27-28 ડિસેમ્બર 2025</div>
+            </div>
+            
+            <div id="en-header" class="hidden">
+                <div class="title">Shri Mahaveeraya Namah</div>
+                <div class="main-title">Shri Mananiya Kumudben Hiralal Shah</div>
+                <div class="subtitle">Anand Utsav Program</div>
+                <div class="date-badge">Date: 27-28 December 2025</div>
+            </div>
+        </div>
+        
+        <div class="photo-section">
+            <div class="photo-frame">
+                <div class="photo-placeholder">
+                    🙏
+                </div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <!-- Gujarati Content -->
+            <div id="gu-content">
+                <div class="day-section">
+                    <div class="day-header">
+                        <div class="day-icon">1</div>
+                        <span>27 ડિસેમ્બર 2025 (શનિવાર)</span>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">સવારે 09:00</div>
+                        <div class="activity">મહેમાનોનું આગમન</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">09:30</div>
+                        <div class="activity">નવકારશી</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">10:00</div>
+                        <div class="activity">દેરાસરમાં વાસુપૂજ્ય મંડપ દ્વારા પંચકલ્યાણ પૂજા</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">લાલાર્થી</div>
+                        <div class="activity">નૈકુબેન મહેન્દ્રકુમાર શાહ સંઘપૂરણ પ્રભાવના (મામા-માસી) (લાલાયો)</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">બપોરે 12:30</div>
+                        <div class="activity">ભોજન સમારેલ</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">02:00 થી 04:00</div>
+                        <div class="activity">આરામ</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">04:30</div>
+                        <div class="activity">ટી-સ્નેક્સ</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">સાંજે 07:30</div>
+                        <div class="activity">ડીનર - હોટેલ ધરતી ગાર્ડન</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">રાત્રે 09:30</div>
+                        <div class="activity">"કુટુંબીજનો સાથે સત્સંગ"</div>
+                    </div>
+                </div>
+                
+                <div class="day-section">
+                    <div class="day-header">
+                        <div class="day-icon">2</div>
+                        <span>28 ડિસેમ્બર 2025 (રવિવાર)</span>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">સવારે 09:00</div>
+                        <div class="activity">નવકારશી</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">10:00</div>
+                        <div class="activity">દેવ દર્શન</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">બપોરે 12:30</div>
+                        <div class="activity">ભોજન સમારેલ</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">02:00 થી 04:00</div>
+                        <div class="activity">આરામ</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">04:30</div>
+                        <div class="activity">કુમુદબેન નો સત્સંગ સમારેલ અને આભારવિધિ (ટી-સ્નેક્સ)</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">સાંજે 07:30</div>
+                        <div class="activity">ડીનર - હોટેલ ધરતી ગાર્ડન</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">રાત્રે 09:00</div>
+                        <div class="activity">સત્સંગ અને આભારવિધિ</div>
+                    </div>
+                </div>
+                
+                <!-- Menu Section -->
+                <div class="menu-section">
+                    <div class="menu-title">ભોજન મેનુ</div>
+                    
+                    <div class="menu-grid">
+                        <!-- Day 1 Breakfast -->
+                        <div class="menu-card">
+                            <div class="menu-time">27/12 - સવારે નાસ્તો (09:30)</div>
+                            <ul class="menu-items">
+                                <li>ખામણા, મેળ, પુરી, ઢેપાંચા</li>
+                                <li>અમદલીયો</li>
+                                <li>ચા-દૂધ-કોફી</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 1 Lunch -->
+                        <div class="menu-card">
+                            <div class="menu-time">27/12 - બપોરનું જમણ (12:30)</div>
+                            <ul class="menu-items">
+                                <li>સુપ: બ્યોટીકી લપ</li>
+                                <li>સલાડ, ગરમાગરમ રોટલી</li>
+                                <li>કાચુકર હ્યાપર ટપકડી</li>
+                                <li>બ્હાભજી</li>
+                                <li>મીઠા ઉધીયા, પુરી</li>
+                                <li>કાજુ મસાળા</li>
+                                <li>સેંતકોલ</li>
+                                <li>ક્ષેમાળા</li>
+                                <li>દાળ-ભાત-પાપડ-છરુળી</li>
+                                <li>શ્લાક (હાકમ કૂટર)</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 1 Evening -->
+                        <div class="menu-card">
+                            <div class="menu-time">27/12 - સાંજનું જમણ (06:00)</div>
+                            <ul class="menu-items">
+                                <li>પાઉભાજી</li>
+                                <li>કાચુકર ભુદરપાક</li>
+                                <li>પુલાક</li>
+                                <li>ઢઢી</li>
+                                <li>દાદા-પાપડ-મરચા</li>
+                                <li>શ્લાક</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 2 Breakfast -->
+                        <div class="menu-card">
+                            <div class="menu-time">28/12 - સવારે નાસ્તો (09:30)</div>
+                            <ul class="menu-items">
+                                <li>ફાફડા ગાદીયા, કંસર જલેબી</li>
+                                <li>ખામણા, શુધ્ધા</li>
+                                <li>ઢઢી, ગરશો, ક્ષાકારી</li>
+                                <li>ચા-દૂધ-કોફી</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 2 Lunch -->
+                        <div class="menu-card">
+                            <div class="menu-time">28/12 - બપોરનું જમણ (12:30)</div>
+                            <ul class="menu-items">
+                                <li>કાચુકર ચોડો</li>
+                                <li>ડાળા ભુલાખણુ</li>
+                                <li>વાલ</li>
+                                <li>પનીર ખરર મસાલા-પુરી</li>
+                                <li>ઉટલેકો</li>
+                                <li>હિપુનરોલ</li>
+                                <li>મઠાની લુફીદાળ</li>
+                                <li>ઢઢી-ભાત</li>
+                                <li>ચરુળી, પાપડ-ન્યાક</li>
+                                <li>દાદા</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 2 Evening -->
+                        <div class="menu-card">
+                            <div class="menu-time">28/12 - સાંજનું જમણ (06:00)</div>
+                            <ul class="menu-items">
+                                <li>દોલ-પુરી</li>
+                                <li>દાલકોરા-ચુરાસાઈમ</li>
+                                <li>કોપાકાતરી</li>
+                                <li>પાપડ-મરચા</li>
+                                <li>દાદા</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Location Section -->
+                <div class="location-section">
+                    <div class="location-title">સ્થળ</div>
+                    <div class="location-details">
+                        <strong>વિનય વાટીકા</strong>
+                        જૈન સંસ્કૃતિ ધામ - કોડારીયા<br>
+                        વઢવાણ, જિલ્લો સુરેન્દ્રનગર<br>
+                        ગુજરાત
+                    </div>
+                    <div class="contact-info">
+                        <strong>સંપર્ક:</strong><br>
+                        <a href="tel:+919427287127">94272 87127</a>
+                        <div style="margin-top: 8px; font-size: 16px;">(વિનય વાટીકા)</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <a href="https://maps.google.com/?q=Vinay+Vatika+Wadhwan+Surendranagar+Gujarat" target="_blank" class="map-button">
+                            ગૂગલ મેપ્સ પર જુઓ
+                        </a>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29422.4!2d71.7289!3d22.7289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39598f5e5e5e5e5e%3A0x5e5e5e5e5e5e5e5e!2sWadhwan%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1734155000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- English Content -->
+            <div id="en-content" class="hidden">
+                <div class="day-section">
+                    <div class="day-header">
+                        <div class="day-icon">1</div>
+                        <span>27 December 2025 (Saturday)</span>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Morning 09:00</div>
+                        <div class="activity">Guest Arrival</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">09:30</div>
+                        <div class="activity">Navkar Recitation</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">10:00</div>
+                        <div class="activity">Panchkalyanak Puja at Temple by Vasupujya Mandap</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Sponsor</div>
+                        <div class="activity">Naikuben Mahendrakumar Shah Sanghpuran Prabhavana (Uncle-Aunt) (Sponsors)</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Afternoon 12:30</div>
+                        <div class="activity">Lunch Ceremony</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">02:00 to 04:00</div>
+                        <div class="activity">Rest</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">04:30</div>
+                        <div class="activity">Tea & Snacks</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Evening 07:30</div>
+                        <div class="activity">Dinner - Hotel Dharti Garden</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Night 09:30</div>
+                        <div class="activity">"Satsang with Family Members"</div>
+                    </div>
+                </div>
+                
+                <div class="day-section">
+                    <div class="day-header">
+                        <div class="day-icon">2</div>
+                        <span>28 December 2025 (Sunday)</span>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Morning 09:00</div>
+                        <div class="activity">Navkar Recitation</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">10:00</div>
+                        <div class="activity">Temple Darshan</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Afternoon 12:30</div>
+                        <div class="activity">Lunch Ceremony</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">02:00 to 04:00</div>
+                        <div class="activity">Rest</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">04:30</div>
+                        <div class="activity">Kumudben Memorial Satsang and Thanksgiving Ceremony (Tea-Snacks)</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Evening 07:30</div>
+                        <div class="activity">Dinner - Hotel Dharti Garden</div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="time">Night 09:00</div>
+                        <div class="activity">Satsang and Thanksgiving Ceremony</div>
+                    </div>
+                </div>
+                
+                <!-- Menu Section -->
+                <div class="menu-section">
+                    <div class="menu-title">Food Menu</div>
+                    
+                    <div class="menu-grid">
+                        <!-- Day 1 Breakfast -->
+                        <div class="menu-card">
+                            <div class="menu-time">27/12 - Breakfast (09:30)</div>
+                            <ul class="menu-items">
+                                <li>Khamana, Methi, Puri, Dhepancha</li>
+                                <li>Amdaliya</li>
+                                <li>Tea-Milk-Coffee</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 1 Lunch -->
+                        <div class="menu-card">
+                            <div class="menu-time">27/12 - Lunch (12:30)</div>
+                            <ul class="menu-items">
+                                <li>Soup: Byotiki Lap</li>
+                                <li>Salad, Hot Rotli</li>
+                                <li>Kachukar Hyapar Tapkadi</li>
+                                <li>Bhabaji</li>
+                                <li>Mitha Udhiya, Puri</li>
+                                <li>Kaju Masala</li>
+                                <li>Sentakol</li>
+                                <li>Shemala</li>
+                                <li>Dal-Bhat-Papad-Charuli</li>
+                                <li>Shlak (Hakam Kuter)</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 1 Evening -->
+                        <div class="menu-card">
+                            <div class="menu-time">27/12 - Dinner (06:00)</div>
+                            <ul class="menu-items">
+                                <li>Pav Bhaji</li>
+                                <li>Kachukar Bhudarpak</li>
+                                <li>Pulak</li>
+                                <li>Dhadhi</li>
+                                <li>Dada-Papad-Marcha</li>
+                                <li>Shlak</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 2 Breakfast -->
+                        <div class="menu-card">
+                            <div class="menu-time">28/12 - Breakfast (09:30)</div>
+                            <ul class="menu-items">
+                                <li>Fafda Gathiya, Kansar Jalebi</li>
+                                <li>Khamana, Shuddha</li>
+                                <li>Dhadhi, Garso, Shakari</li>
+                                <li>Tea-Milk-Coffee</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 2 Lunch -->
+                        <div class="menu-card">
+                            <div class="menu-time">28/12 - Lunch (12:30)</div>
+                            <ul class="menu-items">
+                                <li>Kachukar Chodo</li>
+                                <li>Dala Bhulakhanu</li>
+                                <li>Val</li>
+                                <li>Paneer Kharar Masala-Puri</li>
+                                <li>Utleko</li>
+                                <li>Hipunarol</li>
+                                <li>Mathani Lufidal</li>
+                                <li>Dhadhi-Bhat</li>
+                                <li>Charuli, Papad-Nyak</li>
+                                <li>Dada</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Day 2 Evening -->
+                        <div class="menu-card">
+                            <div class="menu-time">28/12 - Dinner (06:00)</div>
+                            <ul class="menu-items">
+                                <li>Dol-Puri</li>
+                                <li>Dalkora-Churasaim</li>
+                                <li>Kopakatari</li>
+                                <li>Papad-Marcha</li>
+                                <li>Dada</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Location Section -->
+                <div class="location-section">
+                    <div class="location-title">Venue</div>
+                    <div class="location-details">
+                        <strong>Vinay Vatika</strong>
+                        Jain Sanskruti Dham - Kodariya<br>
+                        Wadhwan, District Surendranagar<br>
+                        Gujarat, India
+                    </div>
+                    <div class="contact-info">
+                        <strong>Contact:</strong><br>
+                        <a href="tel:+919427287127">94272 87127</a>
+                        <div style="margin-top: 8px; font-size: 16px;">(Vinay Vatika)</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <a href="https://maps.google.com/?q=Vinay+Vatika+Wadhwan+Surendranagar+Gujarat" target="_blank" class="map-button">
+                            View on Google Maps
+                        </a>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29422.4!2d71.7289!3d22.7289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39598f5e5e5e5e5e%3A0x5e5e5e5e5e5e5e5e!2sWadhwan%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1734155000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="share-section">
+            <div class="share-title" id="gu-share-title">આ આમંત્રણ શેર કરો</div>
+            <div class="share-title hidden" id="en-share-title">Share This Invitation</div>
+            <div class="share-buttons">
+                <a href="#" class="share-btn whatsapp-btn" onclick="shareOnWhatsApp(); return false;">
+                    <span>📱</span>
+                    <span id="gu-whatsapp">WhatsApp પર શેર કરો</span>
+                    <span id="en-whatsapp" class="hidden">Share on WhatsApp</span>
+                </a>
+                <button class="share-btn copy-btn" onclick="copyLink()">
+                    <span>🔗</span>
+                    <span id="gu-copy">લિંક કોપી કરો</span>
+                    <span id="en-copy" class="hidden">Copy Link</span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p id="gu-footer">🙏 શ્રી મહાવીરાય નમઃ 🙏</p>
+            <p id="en-footer" class="hidden">🙏 Shri Mahaveeraya Namah 🙏</p>
+            <p style="margin-top: 15px; font-size: 14px; opacity: 0.9;">
+                <span id="gu-footer-text">આપનું સ્વાગત છે</span>
+                <span id="en-footer-text" class="hidden">You are cordially invited</span>
+            </p>
+        </div>
+    </div>
+    
+    <script>
+        let currentLang = 'gu';
+        
+        function toggleLanguage() {
+            const elements = {
+                gu: ['gu-header', 'gu-content', 'gu-footer', 'gu-footer-text', 'gu-share-title', 'gu-whatsapp', 'gu-copy'],
+                en: ['en-header', 'en-content', 'en-footer', 'en-footer-text', 'en-share-title', 'en-whatsapp', 'en-copy']
+            };
+            
+            if (currentLang === 'gu') {
+                elements.gu.forEach(id => document.getElementById(id)?.classList.add('hidden'));
+                elements.en.forEach(id => document.getElementById(id)?.classList.remove('hidden'));
+                document.getElementById('lang-btn-text').textContent = 'ગુજરાતી';
+                currentLang = 'en';
+            } else {
+                elements.en.forEach(id => document.getElementById(id)?.classList.add('hidden'));
+                elements.gu.forEach(id => document.getElementById(id)?.classList.remove('hidden'));
+                document.getElementById('lang-btn-text').textContent = 'English';
+                currentLang = 'gu';
+            }
+        }
+        
+        function shareOnWhatsApp() {
+            const url = window.location.href;
+            const text = currentLang === 'gu' 
+                ? 'શ્રી મનાનીય કુમુદબેન હિરાલાલ શાહ - આનંદ ઉત્સવ પ્રોગ્રામ\nતા: 27-28 ડિસેમ્બર 2025\nવિનય વાટીકા, વઢવાણ\n\nઆમંત્રણ જુઓ:'
+                : 'Shri Mananiya Kumudben Hiralal Shah - Anand Utsav Program\nDate: 27-28 December 2025\nVinay Vatika, Wadhwan\n\nView Invitation:';
+            
+            const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+        
+        function copyLink() {
+            const url = window.location.href;
+            navigator.clipboard.writeText(url).then(() => {
+                const btn = event.target.closest('.copy-btn');
+                const originalText = btn.innerHTML;
+                btn.innerHTML = currentLang === 'gu' ? '✅ કોપી થયું!' : '✅ Copied!';
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                }, 2000);
+            }).catch(err => {
+                alert(currentLang === 'gu' ? 'લિંક કોપી કરવામાં સમસ્યા' : 'Error copying link');
+            });
+        }
+        
+        // Add smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
